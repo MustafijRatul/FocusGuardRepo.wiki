@@ -1,7 +1,3 @@
-### Page 1: Home
-*Title: **Home***
-
-```markdown
 # Welcome to the FocusGuard Pro Wiki! 🛡️
 
 **FocusGuard Pro** is a modern Windows productivity tool designed to help you maintain deep focus by eliminating distractions.
